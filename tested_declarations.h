@@ -1,6 +1,6 @@
 /*
  * Test dla zadania Projekt: czytnik dysku, woluminu, katalogu głównego i plików (3,0)
- * Autor testowanej odpowiedzi: Mateusz Kapka
+ * Autor testowanej odpowiedzi: MacTii
  * Test wygenerowano automatycznie o 2023-01-16 20:15:21.860471
  *
  * Debug: { { test|pprint } }
